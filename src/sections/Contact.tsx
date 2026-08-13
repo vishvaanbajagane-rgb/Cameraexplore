@@ -129,19 +129,19 @@ export function Contact() {
             <ul className="mt-6 flex flex-col gap-5 font-body text-sm text-paper">
               <li className="flex items-center justify-between border-b border-white/10 pb-4">
                 <span className="text-haze">Instagram</span>
-                <span>@camera.explore.studio</span>
+                <span>sarvinarul</span>
               </li>
               <li className="flex items-center justify-between border-b border-white/10 pb-4">
                 <span className="text-haze">Email</span>
-                <span>hello@cameraexplore.studio</span>
+                <span>arulstudiokpm@gmail.com</span>
               </li>
               <li className="flex items-center justify-between border-b border-white/10 pb-4">
                 <span className="text-haze">Phone</span>
-                <span>+91 98765 43210</span>
+                <span>+91 9843779366</span>
               </li>
               <li className="flex items-center justify-between">
                 <span className="text-haze">Location</span>
-                <span>Chennai, India</span>
+                <span>Puducherry, India</span>
               </li>
             </ul>
           </div>
