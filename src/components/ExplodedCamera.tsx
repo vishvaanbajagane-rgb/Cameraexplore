@@ -14,13 +14,13 @@ interface ExplodedCameraProps {
  */
 export function ExplodedCamera({ progress }: ExplodedCameraProps) {
   const { camera } = useThree();
-  const smoothed = useLerpedProgress(progress, 0.09);
+  const smoothed = useLerpedProgress(progress, 0.13);
 
   useFrame(() => {
     const p = smoothed.current;
-    camera.position.z = 5.2 + p * 1.6;
-    camera.position.y = 0.3 + p * 0.4;
-    camera.lookAt(0, 0, 0);
+    camera.position.z = 5.8 + p * 1.35;
+    camera.position.y = 0.05 + p * 0.22;
+    camera.lookAt(0, -0.08, 0);
   });
 
   return <CameraModel progressRef={smoothed} showLabels autoRotate={false} sensorGlow />;

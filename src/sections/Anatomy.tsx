@@ -47,7 +47,7 @@ export function Anatomy() {
   }, [reassembledOpacity, powered, play]);
 
   return (
-    <section id="anatomy" ref={ref} className="relative h-[560vh] w-full bg-void">
+    <section id="anatomy" ref={ref} className="relative h-[500vh] w-full bg-void">
       <div className="sticky top-0 h-[100svh] w-full overflow-hidden">
         <CameraScene cameraPosition={[0, 0.3, 5.2]} fov={32} showParticles>
           <ExplodedCamera progress={explodeProgress} />
